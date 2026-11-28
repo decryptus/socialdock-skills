@@ -1,0 +1,60 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "socialdock",
+  "version": "1.0.2",
+  "description": "Create multilingual captions and importable SocialDock video pack ZIPs from your videos and brief.",
+  "author": {
+    "name": "Le New Deal",
+    "email": "contact@socialdock.studio",
+    "url": "https://socialdock.studio/skill"
+  },
+  "homepage": "https://socialdock.studio/skill",
+  "repository": "https://github.com/decryptus/socialdock-skills",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "video",
+    "youtube",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "captions",
+    "translation",
+    "multilingual"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SocialDock",
+        "shortDescription": "Multilingual video packs",
+        "longDescription": "Turn your videos and brief into a SocialDock pack ZIP with YouTube titles and descriptions and captions for Instagram, Facebook, LinkedIn, TikTok, Pinterest and Threads. Review the texts and import the ZIP into SocialDock to publish. File creation requires an execution environment; upload and output limits depend on your ChatGPT surface. The plugin does not connect to social accounts or publish posts.",
+        "developerName": "Le New Deal",
+        "category": "Productivity",
+        "capabilities": [
+          "Write captions",
+          "Create SocialDock packs"
+        ],
+        "websiteURL": "https://socialdock.studio/skill",
+        "supportURL": "https://github.com/decryptus/socialdock-skills/issues",
+        "privacyPolicyURL": "https://socialdock.studio/privacy",
+        "termsOfServiceURL": "https://socialdock.studio/terms",
+        "defaultPrompt": [
+          "Create a SocialDock pack in French and English from this video and brief.",
+          "Prepare YouTube titles and descriptions and Instagram captions for my attached video.",
+          "Check the text lengths and ZIP structure of my SocialDock pack."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "Current pack rules: optional prompt.txt, https:// addresses, no cut inside a sentence, optional Pinterest boards.txt. Instructions-only package; no MCP server or automatic publishing.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Packs vidéo multilingues",
+            "description": "Transformez vos vidéos et votre brief en ZIP importable dans SocialDock : titres et descriptions YouTube, légendes adaptées aux réseaux et textes multilingues. Relisez le pack dans SocialDock avant de publier. La création des fichiers dépend des outils et des limites de votre environnement ChatGPT. Le plugin ne connecte aucun compte social et ne publie pas automatiquement."
+          }
+        }
+      }
+    }
+  }
+}
