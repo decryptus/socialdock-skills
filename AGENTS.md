@@ -93,7 +93,7 @@ are debt to remove, not examples to copy.
   `skills/`, `README.md`, `LICENSE`, `.gitignore` and the README banners
   (`assets/socialdock-skill-banner-light.png`, `assets/socialdock-skill-banner-dark.png`).
 - Contributor and side material stays on `main` only: `AGENTS.md`, `ROADMAP.md`,
-  `chatgpt/` and `assets/socialdock-skill-social-preview.png`. Directories refuse
+  `chatgpt/` and `assets/brand/social/social-preview-1280x640.png`. Directories refuse
   `AGENTS.md` and `CLAUDE.md` from organisations that are not Verified.
 - The marketplace on `main` installs the plugin from `release`
   (`"source": {"source": "github", "repo": "decryptus/socialdock-skills",
