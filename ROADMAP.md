@@ -33,4 +33,5 @@
 
 ## ChatGPT
 
-- Custom GPT "SocialDock Pack" prepared in `chatgpt/` (November 23, 2026): instructions derived from the skill, settings and publication steps. Not yet created in ChatGPT (needs the owner's ChatGPT account and builder-profile domain verification).
+- Custom GPTs are retired by ChatGPT on December 11, 2026 (migrated GPTs become plugins); the custom GPT was never created and that track is dropped. `chatgpt/instructions.md` now points to the shared skill.
+- ChatGPT plugins (format: skills only, MCP app, or both): standalone `chatgpt/` (skills only) and connected `chatgpt-mcp/` (skill plus the public read-only MCP server `https://api.socialdock.studio/mcp`, tools `socialdock_pack_rules`, `socialdock_check_text`, `socialdock_check_manifest`). The connected plugin is created in the owner's ChatGPT account as a personal plugin (seen November 28, 2026). Next: rebuild both ZIPs from the current skill (1.0.2 rules: `prompt.txt`, https addresses, `boards.txt`), update the personal plugin, verify Le New Deal as organization, prepare test cases and a demo, update the public privacy and skill pages for the MCP transfer, then submit to the ChatGPT directory. The portal refused new skills-only submissions on November 24, so the connected variant is the one to submit.

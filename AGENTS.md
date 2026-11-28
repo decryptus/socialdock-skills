@@ -4,8 +4,15 @@ This public repository distributes the SocialDock plugin for Claude
 (`socialdock`), listed in Anthropic's plugin directory and installable from
 Claude Code with `/plugin install socialdock --marketplace decryptus/socialdock-skills`.
 It holds the plugin manifest, the marketplace manifest, the listing icon and
-banners, the `socialdock-pack` skill, and `chatgpt/`, the same builder as a custom
-GPT for ChatGPT (instructions mirrored from the skill, Markdown only).
+banners and the shared `socialdock-pack` skill. Provider-specific metadata stays
+in `.claude-plugin/` for Claude and `chatgpt/` for the standalone ChatGPT plugin.
+`chatgpt-mcp/` is the connected ChatGPT plugin; its public remote MCP server runs
+in `socialdock-core`, never in this package. Both ChatGPT variants package the
+unchanged shared skill (the connected one as a reference); do not duplicate the
+pack workflow. `chatgpt/plugin.json` and `chatgpt-mcp/plugin.json` are source
+metadata, assembled at the ZIP root as documented in each `PUBLISHING.md`. Do not
+put an OpenAI manifest at the repository root, which remains the Claude plugin
+root. ChatGPT retires custom GPTs on December 11, 2026; there is no GPT variant.
 
 The SocialDock product lives elsewhere and owns the contracts this plugin
 follows: the private [decryptus/socialdock](https://github.com/decryptus/socialdock)
@@ -29,9 +36,11 @@ are debt to remove, not examples to copy.
 
 ## Dependencies and responsibilities
 
-- The plugin is instructions only. Skills tell Claude what to ask, what to write
-  and how to lay out a pack; Claude does the work with its own file tools. Do not
-  add runtime code, MCP servers, hooks or package installs to the plugin.
+- The standalone plugins are instructions only. Skills tell the model what to ask,
+  what to write and how to lay out a pack; it does the work with its own file tools.
+  Do not add runtime code, hosted MCP implementations, hooks or package installs.
+  The connected variant may declare the public HTTPS MCP endpoint in its own
+  `chatgpt-mcp/mcp.json`; never activate it at the Claude repository root.
 - The pack format, folder layout and per-network limits belong to SocialDock. The
   skill restates them; it never extends or reinterprets them. A pack the skill
   describes must be accepted by the SocialDock pack reader unchanged.
@@ -57,10 +66,18 @@ are debt to remove, not examples to copy.
 
 ## Product constraints
 
-- Private by design: a skill reads only the local files the user names and writes
-  the pack next to them. No network requests, no data sent, no account, key or
-  token, no telemetry. Any change to this requires an explicit product decision
-  and an updated README, listing answers and privacy page.
+- Standalone privacy: a skill reads only the files the user provides and writes
+  the pack using the host's file tools. Hosted services process those files under
+  their own data controls; do not claim all processing stays on the user's device.
+  The standalone plugins make no network requests, send no data to SocialDock or
+  social networks, need no SocialDock account, key or token, and add no telemetry.
+  Any change to this requires an explicit product decision and an updated README,
+  listing answers and privacy page.
+- Connected MCP privacy (authorized November 24, 2026): selected text, manifest
+  fields and file names can be sent to `https://api.socialdock.studio/mcp` for
+  read-only checks. No media bytes, credentials, account access or publication.
+  Disclose the transfer before checks; update the public privacy/skill pages
+  before a public release. A metadata check is never full ZIP or provider validation.
 - Never store or relay customer video bytes on SocialDock servers (same rule as
   SocialDock); the plugin never handles hosting.
 - Never invent facts, prices, dates, results or quotes in generated texts; a thin
@@ -93,7 +110,8 @@ are debt to remove, not examples to copy.
   `skills/`, `README.md`, `LICENSE`, `.gitignore` and the README banners
   (`assets/socialdock-skill-banner-light.png`, `assets/socialdock-skill-banner-dark.png`).
 - Contributor and side material stays on `main` only: `AGENTS.md`, `ROADMAP.md`,
-  `chatgpt/` and `assets/brand/social/social-preview-1280x640.png`. Directories refuse
+  `chatgpt/`, `chatgpt-mcp/`, `assets/icon.png` (ChatGPT packages) and
+  `assets/brand/social/social-preview-1280x640.png`. Directories refuse
   `AGENTS.md` and `CLAUDE.md` from organisations that are not Verified.
 - The marketplace on `main` installs the plugin from `release`
   (`"source": {"source": "github", "repo": "decryptus/socialdock-skills",
