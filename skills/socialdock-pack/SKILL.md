@@ -22,6 +22,8 @@ Ask only for what is missing:
   hashtags wanted or refused, brand words to keep untranslated.
 - **Networks** (default: YouTube, Instagram, Facebook, LinkedIn, TikTok) and
   **languages** (default: the languages of the edits).
+- **Thumbnails** (optional): cover images the user already has, PNG or JPEG, shared or
+  per language. Never generate an image.
 
 Never invent facts, prices, dates, results or quotes. If the brief is thin, write
 neutral texts and say what could be improved.
@@ -56,14 +58,16 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
 - `youtube/post.json`:
   `{"version":1,"video":"<source>/video.mp4","sourceLanguage":"<source>","languages":["en","fr"],"categoryId":"28","tags":[]}`.
   The source language's edit is the YouTube video; the other languages become its
-  translations. If a thumbnail is given (PNG or JPEG, 50 MiB maximum), add it as
-  `youtube/thumbnail.png` (or `.jpg`) and `"thumbnail":"thumbnail.png"`.
+  translations. Do not set `"thumbnail"`: covers go in `thumbnails/` (below).
 - `youtube/<lang>/title.txt` and `youtube/<lang>/description.txt` (UTF-8) for every
   language listed in `languages`.
 - `<network>/<lang>/caption.txt` (UTF-8) for each social network (`instagram`,
   `facebook`, `linkedin`, `tiktok`, `pinterest`, `threads`) and language, plus
   `pinterest/<lang>/title.txt` when a Pin title is given. Every `<network>/<lang>/`
   needs a matching `common/<lang>/video.mp4`.
+- Optional, only with thumbnails the user provided: `common/thumbnails/<format>.jpg`
+  (or `.png`) for every language, `common/<lang>/thumbnails/<format>.jpg` when a
+  language has its own. SocialDock gives each network its format (see section 3b).
 - Optional, only when the user wants SocialDock to adapt the texts at import with their
   own AI (for example "add Hindi on YouTube", "formal on LinkedIn"): `prompt.txt` at the
   root for every text and `<network>/prompt.txt` for one network (UTF-8, at most 2,000
@@ -81,10 +85,39 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
 After writing, list the archive, re-read each text file and check it against the
 limits above.
 
+## 3b. Thumbnails
+
+SocialDock picks the cover per network from three formats:
+
+| File | Ratio | Recommended size | Used by |
+| --- | --- | --- | --- |
+| `thumbnails/9x16.jpg` | 9:16 | 1080 × 1920 | Instagram, Pinterest (without 2x3), YouTube Shorts, vertical LinkedIn |
+| `thumbnails/2x3.jpg` | 2:3 | 1000 × 1500 | Pinterest |
+| `thumbnails/16x9.jpg` | 16:9 | 1280 × 720 | YouTube, horizontal LinkedIn |
+
+Facebook, TikTok and Threads take no cover through their APIs.
+
+- **Reuse first.** Sort the user's images into these formats by their real pixel
+  ratio (2 % tolerance). When every needed format is present, use them as they are:
+  copy the files, never re-encode, resize or retouch them.
+- **Check each one** and report, without changing it: ratio off by more than 2 %,
+  smaller than the recommended size, heavier than the network accepts (YouTube 2 MiB,
+  Instagram 8 MiB, Pinterest and LinkedIn 10 MiB).
+- **Missing format.** Say which networks lack a cover and offer to crop one from the
+  closest provided image (for example a 2:3 or 16:9 crop of a 9:16 image, centred, or
+  where the user says). Crop only after the user agrees, never upscale, keep the
+  original untouched and write the crop as a new file; say which files are crops.
+  Without a 9:16 or 2:3 image, Instagram and Pinterest use a frame of the video that
+  the user picks in SocialDock.
+- Instagram crops a 9:16 cover to 4:5 in the feed and 3:4 in the profile grid: remind
+  the user to keep titles and faces inside the central part. SocialDock shows these
+  zones on each card.
+
 ## 4. Hand over
 
 Give the user the ZIP and a short table of what it contains (network × language,
-first words of each caption). Remind them to import it in SocialDock
+first words of each caption, and the cover each network gets: which file, cropped or
+provided, or a video frame). Remind them to import it in SocialDock
 (**Publications → Import a pack**), review the captions and destinations, then
 publish. Local packs can hold videos up to 16 GiB.
 

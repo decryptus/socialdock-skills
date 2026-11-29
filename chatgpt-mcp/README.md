@@ -4,7 +4,7 @@ Prepare multilingual video packs and check their texts and declared file paths
 with the SocialDock MCP service. ChatGPT writes the captions and assembles the
 ZIP using its file tools; SocialDock supplies pack rules and metadata checks.
 
-**Status:** 0.2.0 (November 28, 2026). The MCP endpoint is deployed at
+**Status:** 0.2.1 (November 29, 2026: pack thumbnails by format). The MCP endpoint is deployed at
 `https://api.socialdock.studio/mcp` (socialdock-core, November 24) and the plugin
 is installed as a personal plugin in the owner's ChatGPT account. Directory review
 and publication are separate, outstanding steps.

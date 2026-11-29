@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "socialdock",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Create multilingual captions and importable SocialDock video pack ZIPs from your videos and brief.",
   "author": {
     "name": "Le New Deal",
