@@ -17,6 +17,15 @@
   AI at import; web addresses always in full with `https://`; texts shortened at the end
   of a sentence or word, never in the middle. Release: copy to `release` per AGENTS.md.
 
+## 1.0.3 (ChatGPT connected 0.2.1) — prepared November 29, 2026 (not released)
+
+- Thumbnails: the skill places the user's cover images by format in
+  `common/[<lang>/]thumbnails/9x16|2x3|16x9`, checks ratio, size and weight without
+  changing them, crops a missing format from a provided image only when the user
+  agrees (never upscaled, written as a new file), and never generates an image. The
+  hand-over says which cover each network gets. Mirrors SocialDock's pack format
+  (socialdock#126) and the private copy with `build_pack.py` (socialdock#127).
+
 ## Next
 
 - After approval: publish the first version, set up push updates on the plugin's

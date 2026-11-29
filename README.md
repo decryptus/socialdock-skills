@@ -34,11 +34,12 @@ what it contains.
 
 | | |
 | --- | --- |
-| YouTube | Searchable title and description per language, tags, optional thumbnail; one video with translations |
+| YouTube | Searchable title and description per language, tags; one video with translations |
 | Instagram · Facebook · TikTok | Reel captions written for each network, hashtags where they help |
 | LinkedIn | A professional post per language |
 | Pinterest | Pin title and description |
 | Threads | A short conversational post |
+| Covers | Your thumbnails placed by format (9:16, 2:3, 16:9) and checked; a missing format cropped from one of them only if you agree; no image is ever generated |
 
 Limits checked before the ZIP is written: YouTube title 100 characters,
 description 5,000 UTF-8 bytes, tags 450 characters; Instagram and TikTok 2,200
@@ -47,8 +48,8 @@ Threads 500 UTF-8 bytes. Every network and language needs a matching video edit.
 
 ## Private by design
 
-- Reads only the local files you point it to (your MP4 edits and an optional
-  thumbnail) and writes one ZIP file next to them.
+- Reads only the local files you point it to (your MP4 edits and optional
+  thumbnails) and writes one ZIP file next to them.
 - Makes **no network requests**, sends **no data** anywhere, needs **no account,
   API key or token**, and **never publishes**: publishing happens later, in
   SocialDock, after your confirmation.
