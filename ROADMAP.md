@@ -10,12 +10,13 @@
 - Submitted to Anthropic's plugin directory (portal validation passed; waiting for
   the security scan and review). Public page: https://socialdock.studio/skill.
 
-## 1.0.2 — prepared November 28, 2026 (not released)
+## 1.0.2 — released on `release` November 28, 2026
 
 - The skill and the ChatGPT instructions can write optional `prompt.txt` files (root for
   every text, `<network>/prompt.txt` for one network) that SocialDock sends to the user's
   AI at import; web addresses always in full with `https://`; texts shortened at the end
-  of a sentence or word, never in the middle. Release: copy to `release` per AGENTS.md.
+  of a sentence or word, never in the middle. Copied to `release` on November 28, 2026
+  (commit `851f998`); the directory listing update is tracked separately.
 
 ## 1.0.3 (ChatGPT connected 0.2.1) — prepared November 29, 2026 (not released)
 
