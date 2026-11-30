@@ -178,8 +178,10 @@ are debt to remove, not examples to copy.
 - Keep merging, building a release candidate, operational qualification and
   stable publication as separate steps. A merge never authorizes a publication
   or a deployment.
-- Merge a development PR when the required CI checks pass and the owner has
-  reviewed it. Operational qualification, where the project defines one, protects
+- Merge a pull request as soon as its required CI checks pass (or right away when
+  it runs none, such as a docs-only change); the owner does not approve each merge
+  (owner decision, November 30, 2026). Releases, store submissions and running
+  deployment batches stay owner decisions. Operational qualification, where the project defines one, protects
   stable publication; it does not gate ordinary merges.
 - Publish release candidates (`X.Y.ZrcN` or the platform's pre-release
   equivalent) from the exact tested CI artifacts, never rebuilt, and only to
