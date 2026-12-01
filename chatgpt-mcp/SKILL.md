@@ -54,7 +54,9 @@ example, use `fr/video.mp4`. Use `{}` when no post.json is present.
 
 Fix reported paths and metadata before packaging. A successful response checks
 only the declared metadata. Inspect the actual media, text files and ZIP locally;
-never claim the MCP server inspected videos, subtitles or file contents. Do not
+never claim the MCP server inspected videos, subtitles or file contents. It does not check post options (`privacy`,
+`madeForKids`, `aiGenerated`, `collaborators`, `footer`): check them locally against the
+shared workflow, counting each caption with its end text. Do not
 infer valid accounts, destinations, Pro entitlements or successful publication.
 
 ## Deliver or explain a limitation

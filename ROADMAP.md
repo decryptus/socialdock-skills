@@ -26,6 +26,15 @@
   hand-over says which cover each network gets. Mirrors SocialDock's pack format
   (socialdock#126) and the private copy with `build_pack.py` (socialdock#127).
 
+## 1.0.4 (ChatGPT connected 0.2.2) — prepared December 1, 2026 (not released)
+
+- Post options: the skill can write, only when the user states them, YouTube
+  `privacy`, `madeForKids` and `aiGenerated` in `youtube/post.json`, Instagram
+  `collaborators` (up to 3) and `aiGenerated` in `instagram/post.json`, and an end text
+  (`footer`) per network, counted in each network's limit. Mirrors SocialDock 0.4.0.43
+  (post options on the cards) and its pack format. The connected ChatGPT skill checks
+  these options locally (the MCP manifest check does not cover them).
+
 ## Next
 
 - After approval: publish the first version, set up push updates on the plugin's

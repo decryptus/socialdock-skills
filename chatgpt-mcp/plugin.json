@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "socialdock-mcp",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Prepare multilingual SocialDock packs with live pack rules and read-only text and manifest checks.",
   "author": {
     "name": "Le New Deal",
