@@ -78,6 +78,23 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
   board name per line as the user wrote it, or `pinterest/<lang>/boards.txt` when the
   boards differ by language. Never invent a board name: without this file SocialDock
   uses the profile's default boards or asks the user.
+- Optional, only for post options the user states (never answer them for the user):
+  - In `youtube/post.json`, next to the fields above: `"privacy": "private"`,
+    `"unlisted"` or `"public"` (final visibility), `"madeForKids": true|false` and
+    `"aiGenerated": true|false` (realistic altered or synthetic content). Without them,
+    SocialDock uses the profile's YouTube settings or asks before publishing.
+  - `<network>/post.json` for a social network, top-level fields only (no `posts` list,
+    the caption files stay where they are): `{"version":1,"collaborators":["name"]}`
+    (Instagram only, up to 3 usernames, each accepts the invitation in Instagram) and
+    `"aiGenerated": true` (sent as Instagram's AI label; other networks have no such
+    API field and SocialDock warns).
+  - `"footer"` in any of these files: end text (hashtags, link, signature; up to 1,000
+    characters) that SocialDock adds after every caption of that network, or after each
+    YouTube description. Do not repeat it in the caption files. The caption plus the
+    end text must stay within the network's limit (YouTube description 5,000 UTF-8
+    bytes, Instagram 30 hashtags in total). `""` adds none; without it the profile's
+    end text applies.
+  All of these stay editable on the task card in SocialDock until the post is sent.
 - Lowercase network and language folder names, valid language codes (`en`, `fr`,
   `pt-BR`), nothing else in the archive. YouTube is optional: a pack can target only
   social networks, but `common/` alone publishes nothing.
@@ -116,8 +133,8 @@ Facebook, TikTok and Threads take no cover through their APIs.
 ## 4. Hand over
 
 Give the user the ZIP and a short table of what it contains (network × language,
-first words of each caption, and the cover each network gets: which file, cropped or
-provided, or a video frame). Remind them to import it in SocialDock
+first words of each caption, the cover each network gets: which file, cropped or
+provided, or a video frame, and any post options set in `post.json`). Remind them to import it in SocialDock
 (**Publications → Import a pack**), review the captions and destinations, then
 publish. Local packs can hold videos up to 16 GiB.
 
