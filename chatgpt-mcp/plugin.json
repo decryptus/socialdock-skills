@@ -47,7 +47,7 @@
         "logo": "./assets/icon.png"
       },
       "publication": {
-        "release_notes": "Current pack rules from the shared skill: optional prompt.txt, https:// addresses, no cut inside a sentence, optional Pinterest boards.txt. Public pack rules, text limits and declared manifest/path checks. No video uploads or publication.",
+        "release_notes": "Current pack rules from the shared skill: optional post options in post.json (YouTube visibility, made for kids and AI label, Instagram collaborators and AI label, an end text per network, counted in each limit), optional prompt.txt, https:// addresses, no cut inside a sentence, optional Pinterest boards.txt. Public pack rules, text limits and declared manifest/path checks. No video uploads or publication.",
         "translations": {
           "fr-FR": {
             "subtitle": "Packs et contrôles en ligne",
