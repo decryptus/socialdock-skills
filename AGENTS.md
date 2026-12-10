@@ -19,7 +19,9 @@ follows: the private [decryptus/socialdock](https://github.com/decryptus/sociald
 repository owns the extension, the Android app, the pack format
 (`docs/PACK-FORMAT.md`), the network limits, the `build_pack.py` helper and its
 tests; [decryptus/socialdock-core](https://github.com/decryptus/socialdock-core)
-owns the connection service and the public site (including `/skill`). Change a
+owns the connection service and the public MCP server;
+[decryptus/socialdock-web](https://github.com/decryptus/socialdock-web) owns the
+public site `socialdock.studio` (including `/skill`). Change a
 shared contract in its owning repository first, then mirror it here.
 
 # Engineering requirements
@@ -160,7 +162,7 @@ are debt to remove, not examples to copy.
   install, example, limits, privacy, support). `AGENTS.md` and `ROADMAP.md` are
   contributor material; keep maintainer procedures, portal steps and account
   details out of the README and the listing.
-- The public FR/EN page (`/skill`, in `decryptus/socialdock-core`) is user
+- The public FR/EN page (`/skill`, in `decryptus/socialdock-web`) is user
   documentation: update it with the README when behaviour, install steps or
   contact change. Never include credentials or private infrastructure evidence.
 - Before delivery, check links in the README, the listing and the public page.
@@ -213,7 +215,8 @@ are debt to remove, not examples to copy.
 ## Shared component placement
 
 - Pack-format and limit changes belong to `decryptus/socialdock`; site and
-  contact changes to `decryptus/socialdock-core`. This repository only mirrors
+  contact changes to `decryptus/socialdock-web`; MCP server changes to
+  `decryptus/socialdock-core`. This repository only mirrors
   them. Record in the contribution which repository owns a new rule.
 
 ## Deliverable and deployment contents
