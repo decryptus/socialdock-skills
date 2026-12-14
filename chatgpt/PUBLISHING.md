@@ -90,7 +90,8 @@ Status on November 24, 2026: the uploaded 1.0.0 draft shows Needs attention.
 The portal reports that new skills-only submissions are not being accepted.
 Version 1.0.1 corrected both publisher fields to Le New Deal. Version 1.0.2
 (November 28, 2026) packages the current shared skill; 1.0.3 (November 29, 2026)
-adds pack thumbnails by format. Neither resolves the
+adds pack thumbnails by format and 1.0.4 (December 1, 2026) post options in
+`post.json`. None resolves the
 skills-only submission restriction; the connected variant (`chatgpt-mcp/`) is the
 path to the directory while it lasts. No MCP server is included here. Approval and
 publication remain outstanding.
