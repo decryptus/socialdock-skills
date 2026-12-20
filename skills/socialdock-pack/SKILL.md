@@ -65,8 +65,9 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
   `facebook`, `linkedin`, `tiktok`, `pinterest`, `threads`) and language, plus
   `pinterest/<lang>/title.txt` when a Pin title is given. Every `<network>/<lang>/`
   needs a matching `common/<lang>/video.mp4`.
-- Optional, only with thumbnails the user provided: `common/thumbnails/<format>.jpg`
-  (or `.png`) for every language, `common/<lang>/thumbnails/<format>.jpg` when a
+- Optional, only with thumbnails the user provided: `common/thumbnails/<format>` (the
+  user's JPEG or PNG file, renamed to the format and keeping its extension) for every
+  language, `common/<lang>/thumbnails/<format>` when a
   language has its own. SocialDock gives each network its format (see section 3b).
 - Optional, only when the user wants SocialDock to adapt the texts at import with their
   own AI (for example "add Hindi on YouTube", "formal on LinkedIn"): `prompt.txt` at the
@@ -120,9 +121,9 @@ SocialDock picks the cover per network from three formats:
 
 | File | Ratio | Recommended size | Used by |
 | --- | --- | --- | --- |
-| `thumbnails/9x16.jpg` | 9:16 | 1080 × 1920 | Instagram, Pinterest (without 2x3), YouTube Shorts, vertical LinkedIn |
-| `thumbnails/2x3.jpg` | 2:3 | 1000 × 1500 | Pinterest |
-| `thumbnails/16x9.jpg` | 16:9 | 1280 × 720 | YouTube, horizontal LinkedIn |
+| `thumbnails/9x16` | 9:16 | 1080 × 1920 | Instagram, Pinterest (without 2x3), YouTube Shorts, vertical LinkedIn |
+| `thumbnails/2x3` | 2:3 | 1000 × 1500 | Pinterest |
+| `thumbnails/16x9` | 16:9 | 1280 × 720 | YouTube, horizontal LinkedIn |
 
 Facebook, TikTok and Threads take no cover through their APIs.
 

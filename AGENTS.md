@@ -111,6 +111,8 @@ are debt to remove, not examples to copy.
   automated review refuses a new plugin that ships any image or font besides the icon
   (finding of December 3, 2026 on 1.0.2, which shipped the README banners), so the
   README shows no picture and the banners stay on `main` only.
+  Published text must not name an image file (no `.png`, `.jpg`, `.svg`… file names):
+  otherwise the icon counts as an unchecked image too.
 - Contributor and side material stays on `main` only: `AGENTS.md`, `ROADMAP.md`,
   `chatgpt/`, `chatgpt-mcp/`, `assets/icon.png` (ChatGPT packages) and
   `assets/brand/social/social-preview-1280x640.png`. Directories refuse
