@@ -88,6 +88,14 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
     (Instagram only, up to 3 usernames, each accepts the invitation in Instagram) and
     `"aiGenerated": true` (sent as Instagram's AI label; other networks have no such
     API field and SocialDock warns).
+  - `"location"` in `instagram/post.json` or `facebook/post.json`: the place, as the
+    numeric ID of its Facebook Page (the Page must have an address), a Facebook link
+    that contains that ID (`facebook.com/profile.php?id=…`, `/p/Name-ID/`), or
+    `{"id":"…","name":"…"}`. Ask the user for it; never guess or look up an ID. A link
+    made only of the Page's short name does not carry the ID: ask for the ID shown under
+    the Page's About › Page transparency.
+  - `pinterest/post.json`: `"link"` (the Pin's destination, a full `https://` address)
+    and `"altText"` (what the video shows, for screen readers, up to 500 characters).
   - `"footer"` in any of these files: end text (hashtags, link, signature; up to 1,000
     characters) that SocialDock adds after every caption of that network, or after each
     YouTube description. Do not repeat it in the caption files. The caption plus the
