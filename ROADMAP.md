@@ -36,7 +36,7 @@
   (post options on the cards) and its pack format. The connected ChatGPT skill checks
   these options locally (the MCP manifest check does not cover them).
 
-## 1.0.5 — prepared December 20, 2026
+## 1.0.5 — released on `release` and approved by the directory December 20, 2026 (`9e8bdcc`)
 
 - Post options: the skill can write, only when the user states them, a place
   (`location`: a Facebook Page ID or a Facebook link that carries it) in
@@ -56,11 +56,16 @@
   a text that names an image file makes the icon count too, and the skill named the
   thumbnail files with their `.jpg`/`.png` extensions. The skill now names them by
   format only (`thumbnails/9x16`, keeping the user's file extension).
+  `9e8bdcc` passed the security scan and the directory policy, was approved and its
+  publication requested on December 20, 2026 (first public version of the plugin;
+  1.0.3 and 1.0.4 were never released on their own).
 
 ## Next
 
-- After approval: publish the first version, set up push updates on the plugin's
-  page in the developer portal (Settings → Updates), check the listing.
+- Set up push updates on the plugin's page in the developer portal (Settings →
+  Updates) and check the public listing once it is live. The listing still shows the
+  first submission's details (author DooWan, app.socialdock.studio links); update them
+  in the portal if they need to change.
 - Short demo video (scenario to prepare) and a French README section.
 - Compare output with and without the plugin (`claude plugin eval`) on a few real
   briefs; tune the per-network guidance.
