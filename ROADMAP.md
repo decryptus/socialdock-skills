@@ -46,8 +46,9 @@
   video when the pack gives no `videoUrl`; `threads/post.json` can carry `altText`
   (1,000 characters), `topic` and `replyControl` (socialdock#200).
 - ChatGPT connected 0.2.3: packages this skill; the connected skill relies on the MCP
-  manifest check for post option values and warnings (socialdock-core#160). Needs a new
-  OpenAI review before it replaces the published 0.2.2.
+  manifest check for post option values and warnings (socialdock-core#160). Submitted to
+  OpenAI on December 20, 2026 (portal checks: no findings), approved the same day and
+  **published**, replacing 0.2.2.
 
 ## Next
 
