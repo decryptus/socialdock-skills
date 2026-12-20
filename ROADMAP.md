@@ -42,8 +42,12 @@
   (`location`: a Facebook Page ID or a Facebook link that carries it) in
   `instagram/post.json` and `facebook/post.json`, and the Pin's destination `link` and
   `altText` in `pinterest/post.json`. Mirrors SocialDock's pack format (socialdock#193).
-  Threads needs no change: captions keep their 500-byte limit, and the Android app (Pro)
-  now hosts the video when the pack gives no `videoUrl`.
+  Threads: captions keep their 500-byte limit, and the Android app (Pro) now hosts the
+  video when the pack gives no `videoUrl`; `threads/post.json` can carry `altText`
+  (1,000 characters), `topic` and `replyControl` (socialdock#200).
+- ChatGPT connected 0.2.3: packages this skill; the connected skill relies on the MCP
+  manifest check for post option values and warnings (socialdock-core#160). Needs a new
+  OpenAI review before it replaces the published 0.2.2.
 
 ## Next
 

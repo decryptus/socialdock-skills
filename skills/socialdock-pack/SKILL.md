@@ -96,6 +96,10 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
     the Page's About › Page transparency.
   - `pinterest/post.json`: `"link"` (the Pin's destination, a full `https://` address)
     and `"altText"` (what the video shows, for screen readers, up to 500 characters).
+  - `threads/post.json`: `"altText"` (what the video shows, up to 1,000 characters),
+    `"topic"` (one topic for the post, 1 to 50 characters, without `#`, `.` or `&`) and
+    `"replyControl"` (who can reply: `"everyone"`, `"accounts_you_follow"`,
+    `"followers_only"` or `"mentioned_only"`).
   - `"footer"` in any of these files: end text (hashtags, link, signature; up to 1,000
     characters) that SocialDock adds after every caption of that network, or after each
     YouTube description. Do not repeat it in the caption files. The caption plus the
