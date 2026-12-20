@@ -50,6 +50,10 @@
   OpenAI on December 20, 2026 (portal checks: no findings), approved the same day and
   **published**, replacing 0.2.2.
 
+- Directory: 1.0.2 was refused by the automated review on December 3, 2026 ("Images
+  or fonts that can't be checked": the README banners). 1.0.5 ships no image besides
+  the icon; the README no longer shows the banners.
+
 ## Next
 
 - After approval: publish the first version, set up push updates on the plugin's

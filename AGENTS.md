@@ -107,8 +107,10 @@ are debt to remove, not examples to copy.
 - `main` is the development branch. The directory tracks `release` (portal
   setting *Tracked branch or tag*), which holds only what the published plugin
   needs: `.claude-plugin/` (`plugin.json`, `icon.png`, `marketplace.json`),
-  `skills/`, `README.md`, `LICENSE`, `.gitignore` and the README banners
-  (`assets/socialdock-skill-banner-light.png`, `assets/socialdock-skill-banner-dark.png`).
+  `skills/`, `README.md`, `LICENSE` and `.gitignore`. No other image: the directory's
+  automated review refuses a new plugin that ships any image or font besides the icon
+  (finding of December 3, 2026 on 1.0.2, which shipped the README banners), so the
+  README shows no picture and the banners stay on `main` only.
 - Contributor and side material stays on `main` only: `AGENTS.md`, `ROADMAP.md`,
   `chatgpt/`, `chatgpt-mcp/`, `assets/icon.png` (ChatGPT packages) and
   `assets/brand/social/social-preview-1280x640.png`. Directories refuse

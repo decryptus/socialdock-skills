@@ -1,6 +1,3 @@
-![SocialDock](assets/socialdock-skill-banner-light.png#gh-light-mode-only)
-![SocialDock](assets/socialdock-skill-banner-dark.png#gh-dark-mode-only)
-
 # SocialDock skill for Claude
 
 **One video, every network, every language.** Give Claude your video edits and a
