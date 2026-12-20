@@ -52,7 +52,10 @@
 
 - Directory: 1.0.2 was refused by the automated review on December 3, 2026 ("Images
   or fonts that can't be checked": the README banners). 1.0.5 ships no image besides
-  the icon; the README no longer shows the banners.
+  the icon; the README no longer shows the banners. 1.0.5 (`5e5a152`) was still refused:
+  a text that names an image file makes the icon count too, and the skill named the
+  thumbnail files with their `.jpg`/`.png` extensions. The skill now names them by
+  format only (`thumbnails/9x16`, keeping the user's file extension).
 
 ## Next
 
