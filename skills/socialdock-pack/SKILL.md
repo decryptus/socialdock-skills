@@ -65,8 +65,9 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
   `facebook`, `linkedin`, `tiktok`, `pinterest`, `threads`) and language, plus
   `pinterest/<lang>/title.txt` when a Pin title is given. Every `<network>/<lang>/`
   needs a matching `common/<lang>/video.mp4`.
-- Optional, only with thumbnails the user provided: `common/thumbnails/<format>.jpg`
-  (or `.png`) for every language, `common/<lang>/thumbnails/<format>.jpg` when a
+- Optional, only with thumbnails the user provided: `common/thumbnails/<format>` (the
+  user's JPEG or PNG file, renamed to the format and keeping its extension) for every
+  language, `common/<lang>/thumbnails/<format>` when a
   language has its own. SocialDock gives each network its format (see section 3b).
 - Optional, only when the user wants SocialDock to adapt the texts at import with their
   own AI (for example "add Hindi on YouTube", "formal on LinkedIn"): `prompt.txt` at the
@@ -88,6 +89,18 @@ Write exactly this layout with Python's `zipfile` (or any ZIP tool):
     (Instagram only, up to 3 usernames, each accepts the invitation in Instagram) and
     `"aiGenerated": true` (sent as Instagram's AI label; other networks have no such
     API field and SocialDock warns).
+  - `"location"` in `instagram/post.json` or `facebook/post.json`: the place, as the
+    numeric ID of its Facebook Page (the Page must have an address), a Facebook link
+    that contains that ID (`facebook.com/profile.php?id=…`, `/p/Name-ID/`), or
+    `{"id":"…","name":"…"}`. Ask the user for it; never guess or look up an ID. A link
+    made only of the Page's short name does not carry the ID: ask for the ID shown under
+    the Page's About › Page transparency.
+  - `pinterest/post.json`: `"link"` (the Pin's destination, a full `https://` address)
+    and `"altText"` (what the video shows, for screen readers, up to 500 characters).
+  - `threads/post.json`: `"altText"` (what the video shows, up to 1,000 characters),
+    `"topic"` (one topic for the post, 1 to 50 characters, without `#`, `.` or `&`) and
+    `"replyControl"` (who can reply: `"everyone"`, `"accounts_you_follow"`,
+    `"followers_only"` or `"mentioned_only"`).
   - `"footer"` in any of these files: end text (hashtags, link, signature; up to 1,000
     characters) that SocialDock adds after every caption of that network, or after each
     YouTube description. Do not repeat it in the caption files. The caption plus the
@@ -108,9 +121,9 @@ SocialDock picks the cover per network from three formats:
 
 | File | Ratio | Recommended size | Used by |
 | --- | --- | --- | --- |
-| `thumbnails/9x16.jpg` | 9:16 | 1080 × 1920 | Instagram, Pinterest (without 2x3), YouTube Shorts, vertical LinkedIn |
-| `thumbnails/2x3.jpg` | 2:3 | 1000 × 1500 | Pinterest |
-| `thumbnails/16x9.jpg` | 16:9 | 1280 × 720 | YouTube, horizontal LinkedIn |
+| `thumbnails/9x16` | 9:16 | 1080 × 1920 | Instagram, Pinterest (without 2x3), YouTube Shorts, vertical LinkedIn |
+| `thumbnails/2x3` | 2:3 | 1000 × 1500 | Pinterest |
+| `thumbnails/16x9` | 16:9 | 1280 × 720 | YouTube, horizontal LinkedIn |
 
 Facebook, TikTok and Threads take no cover through their APIs.
 

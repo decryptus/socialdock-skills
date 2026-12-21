@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "socialdock-mcp",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Prepare multilingual SocialDock packs with live pack rules and read-only text and manifest checks.",
   "author": {
     "name": "Le New Deal",
@@ -47,7 +47,7 @@
         "logo": "./assets/icon.png"
       },
       "publication": {
-        "release_notes": "Current pack rules from the shared skill: optional post options in post.json (YouTube visibility, made for kids and AI label, Instagram collaborators and AI label, an end text per network, counted in each limit), optional prompt.txt, https:// addresses, no cut inside a sentence, optional Pinterest boards.txt. Public pack rules, text limits and declared manifest/path checks. No video uploads or publication.",
+        "release_notes": "New post options from the shared skill: a place on Instagram and Facebook (the Facebook Page ID of the place), Pinterest destination link and alt text, Threads alt text, topic and who can reply. The manifest check now validates post option values and warns when a network does not send an option. Threads packs no longer need a public video URL (the SocialDock app hosts it temporarily with Pro). No video uploads or publication.",
         "translations": {
           "fr-FR": {
             "subtitle": "Packs et contrôles en ligne",
@@ -88,6 +88,12 @@
               "prompt": "Check a YouTube pack with manifest {} and effective files video.mp4 and en/title.txt.",
               "tools_triggered": "socialdock_check_manifest",
               "expected_behavior": "Pass the declared-path check and explain that text and media contents still require local inspection."
+            },
+            {
+              "description": "Validate post options and flag one a network does not send.",
+              "prompt": "Check this Threads manifest: {\"topic\":\"Cooking\",\"replyControl\":\"followers_only\",\"location\":\"123456789012\"}. Effective files: en/caption.txt, en/video.mp4.",
+              "tools_triggered": "socialdock_check_manifest",
+              "expected_behavior": "Accept the topic and reply setting, warn that the location is not sent to Threads and suggest removing it. Do not publish."
             }
           ],
           "negative": [

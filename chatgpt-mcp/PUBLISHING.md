@@ -43,7 +43,7 @@ print(archive)
 
 `mcp.json` declares Streamable HTTP and `auth.type: none` for the public read-only
 tools. Never reuse extension OAuth tokens or insert a secret into the package.
-Five positive and three negative review cases are prepared in `plugin.json`;
+Six positive and three negative review cases are prepared in `plugin.json`;
 these are expected behaviors to test, not results already observed.
 
 Validation on November 24, 2026: the 7-entry development ZIP and byte-identical
