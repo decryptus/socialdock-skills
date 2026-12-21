@@ -1,7 +1,7 @@
 # Repository scope
 
 This public repository distributes the SocialDock plugin for Claude
-(`socialdock`), submitted to Anthropic's plugin directory (review pending) and installable from
+(`socialdock`), listed in Anthropic's plugin directory and installable from
 Claude Code with `/plugin install socialdock --marketplace decryptus/socialdock-skills`.
 It holds the plugin manifest, the marketplace manifest, the listing icon and
 banners and the shared `socialdock-pack` skill. Provider-specific metadata stays

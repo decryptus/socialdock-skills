@@ -93,5 +93,6 @@ Version 1.0.1 corrected both publisher fields to Le New Deal. Version 1.0.2
 adds pack thumbnails by format and 1.0.4 (December 1, 2026) post options in
 `post.json`. None resolves the
 skills-only submission restriction; the connected variant (`chatgpt-mcp/`) is the
-path to the directory while it lasts. No MCP server is included here. Approval and
-publication remain outstanding.
+path to the directory while it lasts. No MCP server is included here. The
+unsubmitted 1.0.1 draft has since been deleted from the portal: only the
+connected plugin (0.2.3) is published.
