@@ -67,7 +67,7 @@ Le New Deal · [contact@socialdock.studio](mailto:contact@socialdock.studio) ·
 ## ChatGPT
 
 SocialDock also exists as a ChatGPT plugin, built from the same shared skill
-(ChatGPT retires custom GPTs on December 11, 2026). Two variants:
+(ChatGPT retired custom GPTs on December 11, 2026). Two variants:
 
 - [`chatgpt/`](https://github.com/decryptus/socialdock-skills/tree/main/chatgpt):
   standalone, instructions only, like the Claude plugin.
@@ -77,8 +77,9 @@ SocialDock also exists as a ChatGPT plugin, built from the same shared skill
   fields and file names are sent to SocialDock; videos and ZIP files are not. It
   needs no account and cannot publish.
 
-Neither is published in the ChatGPT directory yet; the connected variant is
-installed as a personal plugin for testing. Creating the ZIP requires file tools,
+The connected variant is published in the ChatGPT plugin directory (0.2.3 since
+December 20, 2026); the standalone variant is not submitted, as OpenAI does not
+accept new skills-only plugins. Creating the ZIP requires file tools,
 and attachment limits depend on ChatGPT, independently of SocialDock's local pack
 capacity.
 
