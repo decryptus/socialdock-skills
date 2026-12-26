@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "socialdock-mcp",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Prepare multilingual SocialDock packs with live pack rules and read-only text and manifest checks.",
   "author": {
     "name": "Le New Deal",
@@ -47,7 +47,7 @@
         "logo": "./assets/icon.png"
       },
       "publication": {
-        "release_notes": "New post options from the shared skill: a place on Instagram and Facebook (the Facebook Page ID of the place), Pinterest destination link and alt text, Threads alt text, topic and who can reply. The manifest check now validates post option values and warns when a network does not send an option. Threads packs no longer need a public video URL (the SocialDock app hosts it temporarily with Pro). No video uploads or publication.",
+        "release_notes": "Shared skill update: thumbnails are named by format (9x16, 2x3, 16x9) and keep the user's JPEG or PNG file type. Threads: when a pack sets a topic, the caption and footer are written without hashtags, because Threads uses the first hashtag as the topic and refuses a second one; the manifest check now flags a Threads topic with a hashtag in the footer. No video uploads or publication.",
         "translations": {
           "fr-FR": {
             "subtitle": "Packs et contrôles en ligne",
