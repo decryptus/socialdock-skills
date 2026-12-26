@@ -57,8 +57,8 @@ traités dans votre environnement ChatGPT selon ses propres règles de données.
 Les contrôles portent sur les métadonnées déclarées, pas sur les fichiers réels.
 Importez le pack dans SocialDock pour relire les textes, inspecter les médias et
 choisir les destinations avant de publier. La création du ZIP dépend des outils
-et des limites de votre environnement ChatGPT. Cette version est un brouillon de
-développement, pas un plugin déjà publié.
+et des limites de votre environnement ChatGPT. La version 0.2.3 a été approuvée par
+OpenAI et publiée dans l'annuaire des plugins ChatGPT le 20 décembre 2026.
 
 [SocialDock](https://socialdock.studio/skill) ·
 [Privacy](https://socialdock.studio/privacy) ·
