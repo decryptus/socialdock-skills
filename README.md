@@ -77,8 +77,8 @@ SocialDock also exists as a ChatGPT plugin, built from the same shared skill
   fields and file names are sent to SocialDock; videos and ZIP files are not. It
   needs no account and cannot publish.
 
-The connected variant is published in the ChatGPT plugin directory (0.2.3 since
-December 20, 2026); the standalone variant is not submitted, as OpenAI does not
+The connected variant is published in the ChatGPT plugin directory (0.2.4 since
+December 27, 2026); the standalone variant is not submitted, as OpenAI does not
 accept new skills-only plugins. Creating the ZIP requires file tools,
 and attachment limits depend on ChatGPT, independently of SocialDock's local pack
 capacity.

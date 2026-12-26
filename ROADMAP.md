@@ -49,6 +49,10 @@
   manifest check for post option values and warnings (socialdock-core#160). Submitted to
   OpenAI on December 20, 2026 (portal checks: no findings), approved the same day and
   **published**, replacing 0.2.2.
+- ChatGPT connected 0.2.4: thumbnails named by format and no caption hashtag with a
+  Threads topic (#31, #35); the MCP check flags a Threads topic with a footer hashtag
+  (socialdock-core#168). Submitted on December 27, 2026 (portal checks: no findings),
+  approved and **published** the same day, replacing 0.2.3.
 
 - Directory: 1.0.2 was refused by the automated review on December 3, 2026 ("Images
   or fonts that can't be checked": the README banners). 1.0.5 ships no image besides
