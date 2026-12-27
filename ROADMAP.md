@@ -36,6 +36,15 @@
   (post options on the cards) and its pack format. The connected ChatGPT skill checks
   these options locally (the MCP manifest check does not cover them).
 
+## 1.0.6 — released on `release` December 27, 2026
+
+- Threads: with a `topic`, the caption and footer are written without hashtags,
+  because Threads takes the first `#hashtag` as the topic and refuses a second one
+  (error 500 at publish; SocialDock now refuses the pair before publishing,
+  socialdock#219) (#35).
+- Threads: `replyControl` is left out; SocialDock does not send it until Meta
+  approves `threads_manage_replies` (socialdock#220).
+
 ## 1.0.5 — released on `release` and approved by the directory December 20, 2026 (`9e8bdcc`)
 
 - Post options: the skill can write, only when the user states them, a place
