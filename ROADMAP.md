@@ -36,6 +36,13 @@
   (post options on the cards) and its pack format. The connected ChatGPT skill checks
   these options locally (the MCP manifest check does not cover them).
 
+## 1.0.7 — released on `release` December 31, 2026 (`03c6868`)
+
+- README only: the connected ChatGPT plugin is published as 0.2.5 since December 30,
+  2026 (#40). The skill itself is unchanged since 1.0.6. Copied to `release` by the
+  SocialDock daily delivery (socialdock#258); the directory publishes it after its
+  checks.
+
 ## 1.0.6 — released on `release` December 27, 2026
 
 - Threads: with a `topic`, the caption and footer are written without hashtags,
