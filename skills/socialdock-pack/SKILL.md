@@ -42,6 +42,10 @@ Write natively in each language (not a literal translation) and adapt to each ne
 | Pinterest | Pin title (keywords) and description as caption | Title 100, caption 800 characters |
 | Threads | Very short, conversational | 500 UTF-8 bytes |
 
+Counting: an emoji counts as 2 characters in every limit above except the YouTube title
+(1 per emoji). YouTube descriptions and Threads count UTF-8 bytes: an accented letter
+takes 2, an emoji 4. Leave a margin rather than writing up to the last character.
+
 No `<` or `>` characters anywhere. Write every web address in full with `https://`
 (add it to a bare address such as `example.com`): networks do not all turn a bare
 address into a link, and Instagram and TikTok captions show none clickable. Keep the
